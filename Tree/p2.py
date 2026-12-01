@@ -170,7 +170,12 @@ class BST:
         right_height = self.height(node.right)
 
         return 1 + max(left_height, right_height)
-
+    #search
+    def search(self,key):
+        current = self.root
+        if key < current.data:
+            
+    
 
 # Create the BST
 tree = BST()
