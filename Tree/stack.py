@@ -8,23 +8,23 @@ class Stack:
     def isempty(self):
         return self.top is None
     def push(self,new_node):
-        new_node.next=self.top
+        new_node.next = self.top
         self.top = new_node
     def display(self):
         temp=self.top
-        print("Print the ticket id")
+        print("ticket id")
         while temp:
             print(temp.t_Id)
             temp=temp.next
     def pop(self):
         if self.isempty():
-            print("stack is empty:")
+            print("stack is empty")
             return None
         else:
             temp=self.top
-            cancel=temp.t_Id
-            self.top=self.top.next
-            temp=None
+            cancel = temp.t_Id
+            self.top = self.top.next
+            temp = None
             return cancel
     def canceled(self):
         ticket= self.pop()
@@ -40,11 +40,12 @@ class Stack:
         print("not found")
     def count(self):
         temp=self.top
-        c=0
+        c =0
         while temp:
             c+=1
             temp=temp.next
-        print("total no of bookings",c)
+        print("total no of rservations",c)
+
 s=Stack()
 s.push(Node(10))
 s.push(Node(20))
